@@ -1,6 +1,10 @@
 # Social_mix API
 
-## Auth POST(No authentication required)
+## Auth 
+
+Type: POST
+
+Authentication: No authentication required
 
 `url: /auth`
 
